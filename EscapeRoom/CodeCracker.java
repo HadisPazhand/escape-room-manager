@@ -17,11 +17,6 @@ public class CodeCracker {
             System.out.println("Enter number of digits (3-6)");
             numDigits = keyboard.nextInt(); 
         } 
-/*} if (numDigits < 2 || numDigits > 7) {
-            System.out.println("Invalid. Enter a number between 3 and 6 >>");
-        }
-        // then keep asking until vlaid 
-*/ 
 
         // step 2 number of attempts ( 1 -10) 
         int numAttempts = 0;
@@ -40,7 +35,7 @@ public class CodeCracker {
         for (int i=0; i < numDigits; i++) {
         secretCode = secretCode + rand.nextInt(10); 
         }
-        //  System.out.println("Secret code generated! You have 5 attempts to crack it.");
+        
         System.out.println("Secret code generated! You have" + numAttempts + " attempts to crack it.");
 
         // step 4 let player guest - loop attmeots , check coreect postion 
@@ -79,8 +74,6 @@ for (int i = 0; i < numDigits; i++) {
             System.out.println("You failed to crack the code! The code was: " + secretCode);
         }
     
-    // attemptCount++; // move to next attempt
-
 
 keyboard.close();
 }
