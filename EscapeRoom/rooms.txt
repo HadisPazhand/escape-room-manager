@@ -1,0 +1,10 @@
+The Haunted Lab~3~6~45~Horror
+Pirate Cove~2~4~30~Adventure
+Cyber Heist~5~3~60~Sci-Fi
+Jungle Temple~4~5~50~Exploration
+The Grand Library~1~8~25~Mystery
+Frozen Fortress~3~4~40~Fantasy
+Dragon's Lair~5~2~60~Fantasy
+The Time Machine~4~6~55~Sci-Fi
+Sunken Shipwreck~2~5~35~Adventure
+Midnight Carnival~3~4~45~Horror
