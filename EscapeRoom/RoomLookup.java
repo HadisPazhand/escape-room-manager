@@ -86,7 +86,7 @@ public class RoomLookup {
           keyboard.close();
 
 
-        } catch (IOException e) { // ino yad begir 
+        } catch (IOException e) { 
             // so that if file wasnt found it woudlnt crash 
             System.out.println("File not found");
         }
