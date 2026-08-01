@@ -26,7 +26,7 @@ public class SessionManager {
 
     public void run() {
         int choice = 0;
-        // while (choice != 6 || choice != 0) { // was looping forever bc both cant be true at same time
+       
         while (choice != 6) {
             displayMenu();
             choice = kb.nextInt();
@@ -60,7 +60,7 @@ public class SessionManager {
     }
 
     public void addRoom() {
-        // if (room1 == null && room2 == null) { // wasnt checking room2 properly
+        
         if (room1 != null && room2 != null) {
             System.out.println("Both Room slots are taken, cannot add more Rooms");
             return;
@@ -102,7 +102,7 @@ public class SessionManager {
         String roomId = kb.nextLine();
 
         // find the room that matches
-        // if (room1.getRoomId().equalsIgnoreCase(roomId)) { // crashed when room1 was null
+      
         Room selectedRoom = null;
         if (room1 != null && room1.getRoomId().equalsIgnoreCase(roomId)) {
             selectedRoom = room1;
@@ -221,7 +221,7 @@ public class SessionManager {
         }
 
         System.out.println("Session Manager Information");
-        // System.out.println(room1.toString()); // crashed when room1 was null
+      
         if (room1 != null) {
             System.out.println(room1.toString());
         }
