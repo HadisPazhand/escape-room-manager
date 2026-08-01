@@ -39,13 +39,13 @@ public class Room {
  }
  public boolean inSession() {
    // return inSession();
-    return inSession; // its still calling it self on spam?
+    return inSession; 
  }
  public boolean hasTeam() {
     return team != null;
 
 }
-   //     return team.getId();
+
 
  public String getTeamId() {
     if (team != null) {
